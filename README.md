@@ -2,6 +2,8 @@
 
 **M.S. Computer Science (AI) @ Arizona State University** | Ex-ZS Associates | Tempe, AZ
 
+🌐 **Portfolio:** [hetvi6122.github.io](https://hetvi6122.github.io)
+
 I build AI systems that go from raw data to measured results: RAG and LLM apps, agentic workflows, and the data pipelines underneath them. I spent 2.5 years at ZS Associates building NLP, agentic AI, and ETL pipelines for US pharma clients.
 
 🎯 **Seeking Summer 2027 internships** in AI/ML Engineering, Data Science, and Data Engineering.
@@ -43,4 +45,4 @@ I build AI systems that go from raw data to measured results: RAG and LLM apps, 
 
 ## 📫 Connect
 
-[LinkedIn](https://linkedin.com/in/hetvi-patel-a9b6341a4) · [Email](mailto:phetvi6122@gmail.com)
+[Portfolio](https://hetvi6122.github.io) · [LinkedIn](https://linkedin.com/in/hetvi-patel-a9b6341a4) · [Email](mailto:phetvi6122@gmail.com)
